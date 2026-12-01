@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>N0ctuaM1n3rv4</title>
+    <meta name="description" content="个人主页与技术笔记：记录工程实践中的方法、结论与取舍。" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="N0ctuaM1n3rv4" />
+    <meta property="og:description" content="个人主页与技术笔记：记录工程实践中的方法、结论与取舍。" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">N0ctuaM1n3rv4</a>
+        <nav class="nav" aria-label="主导航">
+          <a href="/notes/">笔记</a>
+          <a href="/about.html">关于</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换主题">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <section class="hero">
+        <p class="kicker">Home</p>
+        <h1>N0ctuaM1n3rv4</h1>
+        <p class="lede">
+          写工程实践里的方法、结论与取舍。不追求覆盖全貌，只求写下的东西半年后还能照着做。
+        </p>
+        <ul class="row-links">
+          <li><a href="https://github.com/N0ctuaM1n3rv4">GitHub</a></li>
+          <li><a href="/notes/">全部笔记</a></li>
+          <li><a href="/about.html">关于本站</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="notes-title">
+        <div class="section-head">
+          <h2 id="notes-title">笔记</h2>
+          <a href="/notes/">全部 →</a>
+        </div>
+        <ol class="entries">
+          <li class="entry">
+            <a href="/notes/github-pages-site/">
+              <time datetime="2026-12-01">2026-12-01</time>
+              <span class="entry-title">用纯静态文件搭一个 GitHub Pages 站点</span>
+              <p class="entry-sum">
+                不引入构建工具：目录约定、主题切换不闪烁、发布流程，以及几个容易踩的坑。
+              </p>
+            </a>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 N0ctuaM1n3rv4</span>
+        <span>纯静态构建 · 托管于 GitHub Pages</span>
+      </div>
+    </footer>
+
+    <script src="/assets/main.js" defer></script>
+  </body>
+</html>
